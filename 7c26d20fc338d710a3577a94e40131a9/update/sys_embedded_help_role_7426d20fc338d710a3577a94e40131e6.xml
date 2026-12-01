@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_2330876_sample_0.admin" name="x_2330876_sample_0.admin">3826d20fc338d710a3577a94e40131c8</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>Aradhya</sys_created_by>
+        <sys_created_on>2026-12-01 10:48:16</sys_created_on>
+        <sys_id>7426d20fc338d710a3577a94e40131e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>3826d20fc338d710a3577a94e40131c8</sys_name>
+        <sys_package display_value="Sample Custom App" source="x_2330876_sample_0">7c26d20fc338d710a3577a94e40131a9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Sample Custom App">7c26d20fc338d710a3577a94e40131a9</sys_scope>
+        <sys_update_name>sys_embedded_help_role_7426d20fc338d710a3577a94e40131e6</sys_update_name>
+        <sys_updated_by>Aradhya</sys_updated_by>
+        <sys_updated_on>2026-12-01 10:48:16</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
